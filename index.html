@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Estudos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Lista de Estudos</h1>
+
+<form id="study-form">
+    <input type="text" id="study-input" placeholder="Digite um estudo...">
+    <button type="submit">Adicionar</button>
+    <p id="feedback"></p>
+</form>
+
+<hr>
+
+<form id="api-form">
+    <input type="number" id="user-id" placeholder="User ID (1-10)">
+    <button type="submit">Buscar API</button>
+    <p id="api-feedback"></p>
+</form>
+
+<button id="reload-button">Recarregar última busca</button>
+<p id="status-message"></p>
+
+<ul id="study-list"></ul>
+<p id="empty-state">Nenhum item na lista ainda</p>
+
+<script src="script.js"></script>
+</body>
+</html>
